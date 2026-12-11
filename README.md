@@ -1,13 +1,8 @@
 # Temporal gaps in occurrence records of *Aniba perutilis* (Lauraceae)
 
-Reproducible R code and aggregate data for the manuscript:
-
-> **Temporal gaps in occurrence records of the threatened tree *Aniba perutilis* (Lauraceae) in western South America**  
-> Cadena-Caballero, C. E. — submitted to *Biodiversity Informatics* (Biodiversity Diagnoses section)
-
 * **Author:** Cristian E. Cadena-Caballero  
 * **Affiliation:** School of Biology, Faculty of Sciences, Universidad Industrial de Santander, Bucaramanga, Colombia  
-* **ORCID:** [0000-0002-1502-4967](https://orcid.org/0000-0002-1502-4967)  
+* **ORCID:** (https://orcid.org/0000-0002-1502-4967)  
 * **Contact:** cadena.9605@gmail.com  
 
 ---
@@ -21,13 +16,11 @@ This repository reproduces every table, figure, and analytical result in the man
 * `figures/` — all manuscript and supplementary figures as TIFF (created on first run).
 * `README.md` — this file.
 
-It does **not** include the original GBIF download, precise coordinates, locality text, or the row-level crosswalks that link individual records to grid cells. See [Data sensitivity](#data-sensitivity) below for the reason.
-
 ---
 
 ## Requirements
 
-* **R ≥ 4.5.2** (the version used in the manuscript).
+* **R ≥ 4.5.2**
 * **Optional packages**, only needed to rebuild the figures:
   * `ragg` — TIFF graphics device.
   * `sf` and `rnaturalearthdata` — base maps for Figures 2 and 5.
@@ -144,16 +137,6 @@ All tables are written by `analysis.R` and contain no coordinates. Cell identiti
 | `rounding.csv` | Decimal-rounding sensitivity. |
 | `correlations.csv`, `legacy_index_tests.csv` | Score-component correlations. |
 
-### Private outputs (only when a private directory is supplied)
-
-These files contain record-level identifiers and **must not be committed to GitHub**:
-
-* `Private_grid_crosswalk.csv` — mapping from internal grid keys to opaque codes.
-* `Private_row_crosswalk.csv` — mapping from input rows to representatives and cells.
-* `Ecuador_review.csv`, `Masked_review.csv`, `Review_key.csv`, `Case_index.csv` — curatorial review logs.
-
-The manuscript explicitly states that these are retained in a private review log.
-
 ### Figures (`figures/`)
 
 `figures.R` writes seven TIFF files (180 mm wide, 600 dpi, LZW compression) to `figures/`:
@@ -165,8 +148,6 @@ The manuscript explicitly states that these are retained in a private review log
 * `Figure_5_Verification_priorities.TIFF`
 * `Figure_S1_Grouping_and_quality.TIFF`
 * `Figure_S2_Grid_sensitivity.TIFF`
-
-*Note: Figures 2 and 5 require `sf` and `rnaturalearthdata`. All other figures use base R plus `ragg`.*
 
 ---
 
@@ -203,15 +184,13 @@ followed by a small table of scores, ranks, and classes.
 * Does not publish precise coordinates, locality text, or sheet-level links.
 * Separates the record-level review log into a private directory that is never committed.
 
-The same principle governs the manuscript: the supplementary archive describes processing rules and aggregate results, but the exact mapping between published codes and geographic positions is retained only privately.
-
 If you reuse this code for a different taxon, please adapt the opacity step accordingly. The relevant block is marked `# Fixed, shuffled opaque codes...` in `R/analysis.R`.
 
 ---
 
 ## License
 
-* **Code (`R/*.R`):** released under the MIT License. See `LICENSE` for details.
+* **Code (`R/*.R`):** released under the MIT License.
 * **Aggregate data (`data/*.csv`):** released under CC-BY 4.0, subject to the original GBIF data providers' licenses.
 * **Source data:** The source GBIF download remains under the licenses of the contributing datasets.
 
