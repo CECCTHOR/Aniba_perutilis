@@ -2,8 +2,7 @@
 
 * **Author:** Cristian E. Cadena-Caballero  
 * **Affiliation:** School of Biology, Faculty of Sciences, Universidad Industrial de Santander, Bucaramanga, Colombia  
-* **ORCID:** (https://orcid.org/0000-0002-1502-4967)  
-* **Contact:** cadena.9605@gmail.com  
+* **ORCID:** (https://orcid.org/0000-0002-1502-4967)
 
 ---
 
