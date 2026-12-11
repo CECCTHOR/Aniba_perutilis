@@ -38,3 +38,37 @@ Install the optional packages with:
 
 ```r
 install.packages(c("ragg", "sf", "rnaturalearthdata"))
+
+---
+## Data
+
+The analysis reads the unmodified GBIF SIMPLE_CSV tab-separated export for Aniba perutilis (Catalogue of Life taxon identifier 66QDC), retrieved on 11 July 2026:
+
+GBIF download DOI: 10.15468/dl.u48xgy
+
+1,570 rows, 74 datasets, all with occurrenceStatus = PRESENT.
+
+The file should be kept outside the repository. The script validates the file (row count, unique gbifID, species name, dataset count) before any analysis.
+
+The download is subject to the original data providers' licenses. Consult the GBIF download page for the license of each dataset.
+
+---
+Running the analysis
+From the repository root:
+
+bash
+Rscript R/analysis.R path/to/gbif_export.tsv
+The first argument is the path to the GBIF TSV file. By default, only aggregate tables are written to data/. To also export the private, record-level crosswalks needed for curatorial follow-up (see Data sensitivity), pass a second argument pointing to a directory outside the repository:
+
+bash
+Rscript R/analysis.R path/to/gbif_export.tsv /path/to/private/review_dir
+The analysis runs end-to-end and prints no output on success. It will stop with an error if the input does not match the manuscript's snapshot (n = 1,570; 946 representatives; 800 recent representatives; 59 cells).
+
+To suppress figure generation (useful for CI or when only the tables are needed):
+
+bash
+ANIBA_PLOT=no Rscript R/analysis.R path/to/gbif_export.tsv
+
+---
+
+
