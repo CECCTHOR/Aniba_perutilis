@@ -1,0 +1,16 @@
+"metric","count"
+"Groups",946
+"Singletons",814
+"Multiple rows",132
+"Maximum rows",22
+"Multiple catalogue numbers",36
+"Multiple datasets",28
+"Multiple institution labels",28
+"Mixed basis",0
+"Multiple group keys per coordinate-date",63
+"Different representative under completeness rule",1
+"Eligible rows without recorder and number",289
+"Date intervals among representatives",33
+"Multi-year intervals among representatives",1
+"Date intervals crossing 2010",0
+"Distinct grid cells with a single representative",23

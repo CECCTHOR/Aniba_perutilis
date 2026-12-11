@@ -1,0 +1,15 @@
+"check","n"
+"Input coordinate uncertainty missing",1479
+"Input coordinate pair absent",99
+"Input prior to 1900",3
+"Input prior to 1900 without coordinates",2
+"Input prior to 1900 above 10 km",1
+"Input year 2026",1
+"Eligible year 2026",0
+"Input names under synonym",3
+"Representatives with GBIF rounded-coordinate flag",325
+"Representatives with presumed sign correction",3
+"Representatives with year before 2000",53
+"Representatives from 2000 to 2009",86
+"Representatives from 2010",800
+"Undated representatives",7
