@@ -53,12 +53,6 @@ From the repository root, run:
 Rscript R/analysis.R path/to/gbif_export.tsv
 ```
 
-The first argument is the path to the GBIF TSV file. By default, only aggregate tables are written to `data/`. To also export the private, record-level crosswalks needed for curatorial follow-up (see [Data sensitivity](#data-sensitivity)), pass a second argument pointing to a directory outside the repository:
-
-```bash
-Rscript R/analysis.R path/to/gbif_export.tsv /path/to/private/review_dir
-```
-
 The analysis runs end-to-end and prints no output on success. It will stop with an error if the input does not match the manuscript's snapshot ($n = 1,570$; $946$ representatives; $800$ recent representatives; $59$ cells).
 
 To suppress figure generation (useful for CI or when only the tables are needed):
@@ -183,14 +177,14 @@ followed by a small table of scores, ranks, and classes.
 * Does not publish precise coordinates, locality text, or sheet-level links.
 * Separates the record-level review log into a private directory that is never committed.
 
-If you reuse this code for a different taxon, please adapt the opacity step accordingly. The relevant block is marked `# Fixed, shuffled opaque codes...` in `R/analysis.R`.
+If you reuse this code for a different taxon, please adapt the opacity step accordingly.
 
 ---
 
 ## License
 
-* **Code (`R/*.R`):** released under the MIT License.
-* **Aggregate data (`data/*.csv`):** released under CC-BY 4.0, subject to the original GBIF data providers' licenses.
+* **Code (`R`):** released under the MIT License.
+* **Aggregate data (`data.csv`):** released under CC-BY 4.0, subject to the original GBIF data providers' licenses.
 * **Source data:** The source GBIF download remains under the licenses of the contributing datasets.
 
 ---
